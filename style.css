@@ -1,0 +1,223 @@
+body {
+    font-family: Roboto, Arial;
+    margin: 0;
+}
+
+.main {
+}
+
+
+/*Hero*/
+
+.top {
+    background: rgb(31, 41, 55);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 70px;
+}
+
+.logo {
+    font-size: 24px;
+    color: rgb(249, 250, 248);
+    font-weight: 700;
+}
+
+.list ul{
+    display: flex;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin: 15px;
+    font-size: 18px;
+    color: rgb(229, 231, 235);
+    transition: 0.15s;
+}
+
+ul li:hover {
+    border-bottom: 2px rgb(229, 231, 235) solid;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+
+
+
+/*Main Section 1*/
+
+
+.hero-container {
+    display: flex;
+    margin-top: 30px;
+    padding: 70px;
+}
+
+.hero-contents {
+    width: 700px;
+}
+
+h1 {
+    font-size: 48px;
+    color: rgb(249, 250, 248);
+    font-weight: 900;
+}
+
+.hero-text {
+    font-size: 18px;
+    color: rgb(229, 231, 235);
+    text-align: start;
+}
+
+.hero-btn {
+    padding: 10px 30px;
+    background: rgb(56, 130, 246);
+    border: none;
+    border-radius: 5px;
+    color: rgb(249, 250, 248);
+    font-weight: 600;
+    transition: 0.15s;
+}
+
+.hero-btn:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.hero-image {
+    height: 300px;
+    width: 1000px;
+    background: grey;
+    margin-top: 50px;
+    margin-left: 120px;
+}
+
+
+/*Main Section 2*/
+
+
+.info-container {
+    align-items: center;
+    padding: 100px;
+}
+
+h2 {
+    font-size: 36px;
+    color: rgb(31, 41, 55);
+    font-weight: 900;
+    text-align: center;
+}
+
+.image-story-container {
+    display: flex;
+    justify-content: center;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.image {
+    height: 150px;
+    width: 150px;
+    border-radius: 20px;
+    border: 4px rgb(56, 130, 246) solid;
+}
+
+.image-info {
+    text-align: center;
+    width: 50%;
+    color: rgb(31, 41, 55);
+}
+
+
+/*Main Section 3*/
+
+
+.ceo-message-container {
+    background: rgb(229, 231, 235);
+    padding: 150px;
+}
+
+.ceo-message {
+    font-size: 36px;
+    color: rgb(31, 41, 55);
+}
+
+span {
+    padding: 100px;
+}
+
+
+/*Main Section 4*/
+
+
+.call-container {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+}
+
+.call-message-container {
+    display: flex;
+    justify-content: center;
+    width: 800px;
+    height: 50px;
+    background: rgb(56, 130, 246);
+    padding: 70px;
+    border-radius: 10px;
+}
+
+.call-message {
+}
+
+.call {
+    margin: 0;
+    color: rgb(249, 250, 248);
+}
+
+.message {
+    color: rgb(249, 250, 248);
+    font-size: 18px;
+}
+
+.call-btn {
+    margin-left: 50px;
+    border: 2px rgb(249, 250, 248) solid;
+    background: rgb(56, 130, 246);
+    padding: 10px 45px;
+    border-radius: 4px;
+    color: rgb(249, 250, 248);
+    font-weight: 700;
+    transition: 0.15s;
+}
+
+.call-btn:hover {
+    background: rgb(249, 250, 248);
+    color: rgb(56, 130, 246);
+    border: 2px rgb(56, 130, 246) solid;
+    cursor: pointer;
+}
+
+
+/*Footer*/
+
+
+footer {
+    background: rgb(31, 41, 55);
+    padding: 50px;
+}
+
+p {
+    color: rgb(249, 250, 248);
+    text-align: center;
+}
